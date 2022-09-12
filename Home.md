@@ -1,9 +1,7 @@
-Welcome to the Enterprise-Architecture wiki!
+### Homelab ### 
 
-Sections
+### Server Deployments
+### Archimate
+### EA Repo meta Model
 
-Server Deployments
-Archimate
-EA Repo meta Model
-
-Open Source Market Analysis
+### Open Source Market Analysis
