@@ -4,3 +4,4 @@ Kubernetics
 Sandstorm.io
 CapRover
 Yuru
+Softalicious
